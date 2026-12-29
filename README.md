@@ -1,5 +1,7 @@
 # Cedar Folder Size Analyzer 🌲
 
+[![Build](https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/build.yml/badge.svg)](https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/build.yml)
+
 <p align="center">
   <img src="src/icons/cedar.svg" alt="Cedar Logo" width="128" height="128">
 </p>
