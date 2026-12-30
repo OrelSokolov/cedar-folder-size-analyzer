@@ -1,9 +1,21 @@
 # Cedar Folder Size Analyzer 🌲
 
-[![Build](https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/build.yml/badge.svg)](https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/build.yml)
-
 <p align="center">
   <img src="src/icons/cedar.svg" alt="Cedar Logo" width="128" height="128">
+</p>
+
+<p align="center">
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/build.yml"><img src="https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/release.yml"><img src="https://github.com/OrelSokolov/cedar-folder-size-analyzer/actions/workflows/release.yml/badge.svg" alt="Release CI"></a>
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/releases"><img src="https://img.shields.io/github/v/release/OrelSokolov/cedar-folder-size-analyzer?label=latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/releases"><img src="https://img.shields.io/github/downloads/OrelSokolov/cedar-folder-size-analyzer/total?color=blue" alt="Downloads"></a>
+  <br>
+  <img src="https://img.shields.io/badge/license-Freeware-green" alt="License: Freeware">
+  <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-1.70%2B-orange?logo=rust&logoColor=white" alt="Rust 1.70+"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue" alt="Platform: Windows | Linux">
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/stargazers"><img src="https://img.shields.io/github/stars/OrelSokolov/cedar-folder-size-analyzer?style=flat" alt="Stars"></a>
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/network/members"><img src="https://img.shields.io/github/forks/OrelSokolov/cedar-folder-size-analyzer?style=flat" alt="Forks"></a>
+  <a href="https://github.com/OrelSokolov/cedar-folder-size-analyzer/issues"><img src="https://img.shields.io/github/issues/OrelSokolov/cedar-folder-size-analyzer?style=flat" alt="Issues"></a>
 </p>
 
 A folder and disk size analyzer for Windows and Linux, written in Rust. A convenient tool for visualizing disk space usage with a tree structure.
